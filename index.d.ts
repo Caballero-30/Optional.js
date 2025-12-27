@@ -45,6 +45,13 @@ export default class Optional<T> {
     isPresent(): boolean;
 
     /**
+     * Return true if there is no value present, otherwise false.
+     *
+     * @return true if there is no value present, otherwise false
+     */
+    isEmpty(): boolean;
+
+    /**
      * If a value is present, invoke the specified consumer with the value, otherwise do nothing.
      *
      * @param consumer function to be executed if a value is present
