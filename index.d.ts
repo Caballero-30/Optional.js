@@ -94,6 +94,9 @@ export default class Optional<T> {
      * @return the value, if present, otherwise other
      */
     orElse(other: T): T;
+    orElse(other: null): T | null;
+    orElse(other: undefined): T | undefined;
+    orElse(other: T | null | undefined): T | null | undefined;
 
     /**
      * If a value is present, returns the value, otherwise returns the result produced by the supplying function.
